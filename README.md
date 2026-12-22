@@ -14,7 +14,6 @@
 - 🎓 Studying **BS Computer Science** at **NUML (National University of Modern Languages), Islamabad**
 - 💼 **Virtual Assistant at AL-Fateen** (e-commerce) · former **Web Development Intern at NITB** (Jun–Aug 2024)
 - 🌐 I build **full-stack web apps** with **Laravel / PHP / MySQL** and **ASP.NET Core / EF Core / SQL Server**
-- 📱 Building **mobile apps with React Native** connected to **.NET Web APIs**
 - 🤖 I make **Python automation tools and ML models** (Playwright, Streamlit, scikit-learn)
 - 🧠 Currently learning **Clean Architecture, authentication & authorization in ASP.NET Core** and **Next.js**
 - 🤝 Open to **internships, freelance projects and collaboration**
@@ -40,12 +39,11 @@
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-**Frontend & Mobile**
+**Frontend**
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 
 **AI / ML & Automation**
 
