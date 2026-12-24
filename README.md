@@ -82,8 +82,8 @@
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=M-Shameer&theme=kacho_ga&hide_border=true&count_private=false" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=M-Shameer&theme=kacho_ga&hide_border=true&layout=compact" />
+   <img height="165" src="./profile-summary-card-output/github_dark/3-stats.svg" />
+  <img height="165" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
 </p>
 <img src="https://streak-stats.demolab.com/?user=M-Shameer&theme=kacho_ga&hide_border=true" />
 
